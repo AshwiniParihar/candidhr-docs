@@ -1,157 +1,220 @@
 ---
-title: "Create a Job Posting"
-description: "Learn how to create a new job posting on CandidHR, configure your application form, and invite your team."
+title: "Create a Job (Add Job Module)"
+description: "Create a job posting using the Add Job module, with AI-generated descriptions, scoring weights, filter criteria, and screening questions."
+icon: "plus"
 ---
 
-## Overview
+The Jobs module enables you to create, manage, and monitor all job postings within the platform. To access the Jobs management page, navigate to the left-side menu and click **Jobs**. This page provides a centralized view of all job postings along with their current status.
 
-Creating a job in CandidHR takes you through a 3-step wizard:
-1. **Job Details** — title, type, location, description, skills, salary, and screening settings
-2. **Application Form** — configure what candidates fill out and set scoring criteria
-3. **Team Members** — optionally invite colleagues to collaborate on this job
+Creating a job is the first step in setting up the recruitment process within the CandidHR environment. This section explains the fields and menus available in the job creation interface.
 
-Assigning a workflow to the job is **entirely optional** and can be done at any time after the job is created — it is not part of the creation wizard.
+<Note>
+  Only users assigned the Admin, Editor, or relevant custom roles are authorized to create jobs.
+</Note>
 
----
+To create a new job, navigate to **Jobs > Jobs** and click the **Add Job** button.
 
-## Step-by-step
+<Frame caption="Jobs page showing the Add Job button">
+  <img src="/images/jobs/create-a-job-1-add-job-button.png" alt="Jobs management page with the Add Job button in the top-right corner" />
+</Frame>
+
+## Generating a Job Description
+
+Fill in the core job details: **Job Title**, **Location**, **Employment Type**, **Experience Range**, and **Close Date**. Then click **Generate JD with AI** to create a professional description automatically, and it will also populate the relevant required skills.
+
+<Frame caption="Job creation form with core fields">
+  <img src="/images/jobs/create-a-job-2-generate-jd.png" alt="Job creation form showing Job Title, Location, Employment Type, Experience Range, and Close Date fields" />
+</Frame>
+
+<Frame caption="AI-generated job description populated in the description field">
+  <img src="/images/jobs/create-a-job-3-job-description-ai.png" alt="Job description field filled with AI-generated content after clicking Generate JD with AI" />
+</Frame>
+
+<Frame caption="Required skills populated automatically alongside the AI description">
+  <img src="/images/jobs/create-a-job-4-job-description-ai-2.png" alt="Required skills section showing tags auto-populated from the AI-generated description" />
+</Frame>
+
+### Compensation
+
+Select the currency and enter **Minimum** and **Maximum Salary** values to attract suitable candidates.
+
+<Frame caption="Compensation fields with currency selector and salary range">
+  <img src="/images/jobs/create-a-job-5-compensation.png" alt="Compensation section showing currency dropdown, minimum salary, and maximum salary fields" />
+</Frame>
+
+<Tip>
+  If you already have a ready job description, paste it directly instead of using AI generation.
+</Tip>
+
+**Best Practices**
+
+- Use a clear and specific job title to improve search visibility and attract relevant candidates. Example: *Senior Frontend Developer – React.js* instead of *Developer*.
+- Review AI-generated job descriptions before publishing to ensure accuracy and alignment with company requirements.
+- Include information about work mode (Remote, Hybrid, or On-site) and shift timings whenever applicable.
+
+## Resume Scoring Weights
+
+When resumes are received in the portal, the system automatically assigns a resume score based on predefined evaluation parameters and the weightage configured for each parameter.
+
+In this section, you can customize the weightage assigned to criteria such as Skills, Experience, Projects, Education and Certification according to your hiring requirements. For example, you may assign higher weightage to skills for technical roles or prioritize education and experience for specific positions.
+
+<Frame caption="Resume scoring weights configuration">
+  <img src="/images/jobs/create-a-job-6-resume-scoring-weights.png" alt="Scoring weights section showing sliders for Skills, Experience, Projects, Education, and Certification" />
+</Frame>
+
+<Warning>
+  These weights are critical to the AI evaluation process. Configure carefully for each job posting. Click **Save and Continue** to proceed.
+</Warning>
+
+**Best Practices**
+
+- Assign higher weightage to the most critical evaluation criteria for the role.
+  - Technical roles → prioritize Skills and Projects
+  - Leadership roles → prioritize Experience and Certifications
+- Avoid assigning extremely high weightage to a single criterion unless absolutely necessary.
+- Ensure required skills listed in the job description align with the resume scoring criteria.
+
+## Professional Information
+
+Collect additional work-related details from applicants. Each field can be set as **Off**, **Optional**, or **Mandatory**.
+
+<Frame caption="Professional Information fields with Off/Optional/Mandatory toggles">
+  <img src="/images/jobs/create-a-job-7-professional-info.png" alt="Professional Information section showing a list of fields each with Off, Optional, and Mandatory options" />
+</Frame>
+
+<Frame caption="Additional professional information fields">
+  <img src="/images/jobs/create-a-job-8-professional-info-2.png" alt="Continuation of Professional Information fields including GitHub Profile, LinkedIn Profile, and Personal Website" />
+</Frame>
+
+| Field | Description |
+|---|---|
+| Relevant Experience | Candidate's relevant work experience in months |
+| Notice Period | Candidate's current notice period |
+| Expected Salary | Expected annual compensation |
+| Current Salary | Current annual compensation |
+| Profile Picture | Request a profile photo from applicants |
+| Introduction Video | 1-minute self-introduction video to assess personality and communication |
+| GitHub Profile | GitHub URL – especially useful for technical roles |
+| LinkedIn Profile | Candidate's LinkedIn profile URL |
+| Personal Website | Portfolio or personal website link |
+
+## Filter Criteria
+
+Filter criteria are screening questions used to evaluate whether candidates meet specific job requirements. These questions can include conditions such as willingness to relocate, availability to join within a certain timeframe, possession of required certifications, and similar eligibility factors.
+
+Candidates are required to respond to these questions during the application process. For each criterion, you can define the preferred or expected response. For example, you may configure "Yes" as the expected response for a relocation-related question.
+
+Based on the candidate's response, the system will display a status indicator on the candidate profile.
+
+<Frame caption="Filter criteria configuration with response type and expected answer">
+  <img src="/images/jobs/create-a-job-9-filter-criteria.png" alt="Filter criteria setup showing a screening question field, response type dropdown, and expected answer selector" />
+</Frame>
+
+<Frame caption="Additional filter criteria options">
+  <img src="/images/jobs/create-a-job-10-filter-criteria-2.png" alt="Filter criteria list showing multiple criteria with their configured response types and expected answers" />
+</Frame>
 
 <Steps>
-  <Step title="Navigate to Jobs">
-    Click **Jobs** in the left sidebar. You'll land on the jobs list page.
-
-    <Frame>
-      <img src="/images/jobs/Jobspage.png" alt="Jobs list page with + New Job button" />
-    </Frame>
+  <Step title="Enter a screening question">
+    Enter a screening question (e.g., 'Do you have a valid work permit?').
   </Step>
-
-  <Step title="Click + New Job">
-    Click the **+ New Job** button in the top-right corner. This opens the job creation wizard.
+  <Step title="Select the Response Type">
+    Select the Response Type: Single Select, Radio Buttons, Multi Select, or Yes/No.
   </Step>
-
-  <Step title="Fill in Job Details">
-    Complete the job information fields:
-
-    <Frame>
-      <img src="/images/jobs/createjobsection.png" alt="Create job form" />
-    </Frame>
-
-    | Field | Required | Notes |
-    |---|---|---|
-    | Job Title | Yes | e.g. "Senior Frontend Engineer" |
-    | Employment Type | Yes | Full-time, Part-time, Contract, Internship |
-    | Location | Yes | City, state, or "Remote" |
-    | Job Description | Yes | Supports rich text — bullets, bold, headings. Use AI Assist to generate or rewrite. |
-    | Skills | No | Add required skills and assign resume screening weights |
-    | Experience Range | No | Min/max years of experience for resume scoring |
-    | Education Requirements | No | Minimum qualification level |
-    | Salary Range | No | Shown on the public job page |
-    | Close Date | No | When the job stops accepting applications |
-
-    <Tip>
-      Use **AI Assist** to auto-generate a job description or extract skills from an existing description.
-    </Tip>
-
-    Click **Next** to proceed.
+  <Step title="Define answer choices">
+    Click **Add Option** to define available answer choices.
   </Step>
-
-  <Step title="Configure the Application Form">
-    Set up what candidates see and submit when they apply.
-    <Frame>
-      <img src="/images/jobs/Application-form-preferances.png" alt="Application-form-preferances" />
-    </Frame>
-
-    **Application preferences** — toggle which fields to show candidates:
-    - Work experience, notice period, current CTC
-    - Profile picture, intro video
-    - GitHub, LinkedIn, personal website
-
-    **Filter criteria** — define hard filters to automatically flag or exclude candidates based on specific criteria.
-
-    **Screening questions** — add custom questions candidates must answer:
-    - **Text** — free-form answer
-    - **Multiple choice** — single or multi-select
-    - **Yes/No** — boolean question
-    - **File upload** — e.g. portfolio or cover letter
-
-    You can mark any question as **Required** or **Knockout** (a wrong answer disqualifies the candidate automatically).
-
-    <Tip>
-      All application form settings are optional. You can skip this step and configure the form later by editing the job.
-    </Tip>
-
-    Click **Next** to proceed.
+  <Step title="Set the Expected Answer">
+    In the **Expected Answer** section, select the preferred response.
   </Step>
-
-  <Step title="Invite Team Members (Optional)">
-    Add colleagues who should have access to view and manage this job.
-
-    - Search for team members by name
-    - Selected members will appear in the list below the search
-    - Remove any member by clicking the trash icon next to their name
-
-    <Note>
-      This step is optional — you can skip it and add team members later from the job overview page.
-    </Note>
-
-    Click **Complete** to finish creating the job.
-
-    <Frame>
-      <img src="/images/jobs/jobcreatedsucessfully.png" alt="Job created successfully screen" />
-    </Frame>
+  <Step title="Save the criterion">
+    Click **Add Criteria** to save the configuration.
   </Step>
 </Steps>
 
----
+| Response Type | Description |
+|---|---|
+| Single Select | Allows candidates to choose one option from a dropdown list. |
+| Radio Buttons | Displays visible options where candidates can select only one answer. |
+| Multi Select | Allows candidates to select multiple options from the available choices. |
+| Yes / No | Provides a simple binary choice for quick screening questions. |
 
-## Assigning a workflow (optional)
+**Best Practices**
 
-A workflow defines the screening stages candidates move through for this job (e.g. Resume Review → Phone Screen → Interview). Assigning a workflow is **not required** to create a job — you can do it at any time.
+- Use filter criteria only for essential eligibility requirements. Excessive screening conditions may unintentionally reject qualified candidates.
+- Keep screening questions simple, objective, and easy to understand.
+- Avoid discriminatory or non-job-related questions.
+- Regularly review filter criteria to ensure they align with current hiring requirements.
 
-To assign a workflow after creating the job:
+## Screening Questions
 
-1. Open the job from the Jobs list
-2. Go to the **Workflow** tab on the job detail page
-3. Click **Assign Workflow**
-4. Select an existing workflow from the dropdown, or create a new one
-5. Choose how candidates enter the workflow — via the application form, via email invite, or both
+Create conversational questions for candidates to answer via text or audio. Build Question Sets once and reuse across multiple jobs.
+
+<Frame caption="Screening Questions section showing the Question Library">
+  <img src="/images/jobs/create-a-job-11-screening-questions.png" alt="Screening Questions page with the Question Library and a list of question sets" />
+</Frame>
+
+### Creating a Question Set
+
+<Steps>
+  <Step title="Navigate to the Question Library">
+    Navigate to the **Question Library** section.
+  </Step>
+  <Step title="Create a new set">
+    Click **New Set** beside the Question Set dropdown.
+  </Step>
+  <Step title="Name the set and save">
+    Enter a name (e.g., 'Technical Interview Questions') and click **Create**.
+  </Step>
+</Steps>
+
+<Frame caption="New Question Set creation form">
+  <img src="/images/jobs/create-a-job-12-create-question-set.png" alt="New Set dialog with a name input field and a Create button" />
+</Frame>
+
+### Adding a Question
+
+<Steps>
+  <Step title="Open a Question Set">
+    Open the desired Question Set.
+  </Step>
+  <Step title="Click Add Question">
+    Click **Add Question**.
+  </Step>
+  <Step title="Enter the question details">
+    Enter the question text and specify response duration in seconds.
+  </Step>
+  <Step title="Select the response type">
+    Select the type: **Text** (written) or **Audio** (spoken).
+  </Step>
+  <Step title="Save the question">
+    Click **Add** to save.
+  </Step>
+</Steps>
+
+<Frame caption="Add Question form with text, duration, and type fields">
+  <img src="/images/jobs/create-a-job-13-add-question.png" alt="Add Question form showing question text input, response duration in seconds, and Text/Audio type selector" />
+</Frame>
+
+**Best Practices**
+
+- Limit the number of screening questions to maintain a smooth candidate experience.
+- Use scenario-based or experience-based questions to better assess practical knowledge.
+- Keep audio response durations reasonable to avoid lengthy candidate submissions.
+- Reuse standardized question sets across similar job roles to maintain evaluation consistency.
+
+## Inviting Team Members & Publishing
+
+Invite managers or department heads to collaborate on the job. Once complete:
+
+- **Save** – Creates the job profile (not yet visible to candidates).
+- **Publish Job** – Makes the job live and generates a unique URL.
+- Share the URL via LinkedIn, email campaigns, your careers page, or embed it on your website.
+
+<Frame caption="Inviting team members and publishing the job">
+  <img src="/images/jobs/create-a-job-14-invite-team-publish.png" alt="Invite team members section showing a user search field, plus Save and Publish Job buttons" />
+</Frame>
 
 <Note>
-  You can change or reassign the workflow at any time, as long as no candidates have progressed past the first stage.
+  The user must be a part of the CandidHR environment to access and remain updated on the respective job.
 </Note>
-
-See [Build a Workflow](/jobs/build-a-workflow) for a full guide on creating workflows.
-
----
-
-## Editing a job after creation
-
-You can edit any job detail at any time:
-
-1. Go to **Jobs** → click the job title
-2. Click the **Edit** button on the job overview page
-3. Make your changes and save
-
-<Warning>
-  Changing the job description or preferences after candidates have applied will not retroactively change their screening scores. Re-score from the Resume Screening tab if needed.
-</Warning>
-
----
-
-## Duplicating a job
-
-To reuse a job setup for a similar role:
-
-1. Open the job from the Jobs list
-2. Click the **...** (more options) menu
-3. Select **Duplicate Job**
-
-This copies all settings (preferences, questions, workflow assignment) into a new draft job.
-
----
-
-## Related articles
-
-- [Build a Workflow](/jobs/build-a-workflow)
-- [Launch a Job](/jobs/launch-a-job)
-- [Resume Screening — Scoring & Preferences](/resume-screening/scoring-and-preferences)

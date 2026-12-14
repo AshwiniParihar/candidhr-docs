@@ -1,113 +1,96 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "CandidHR",
+  "name": "CandidHR Docs",
   "logo": {
-    "light": "/images/logo/candidhr-logo.png",
-    "dark": "/images/logo/candidhr-logo.png"
+    "light": "/images/logo-on-white.png",
+    "dark": "/images/logo-white-transparent.png"
   },
-  "favicon": "/images/logo/favicon.ico",
+  "favicon": "/images/favicon.ico",
   "colors": {
-    "primary": "#6366f1",
-    "light": "#818cf8",
-    "dark": "#4338ca"
+    "primary": "#7474f4",
+    "light": "#9898f7",
+    "dark": "#5050d0"
   },
-  "navbar": {
+  "topbar": {
     "links": [
       {
-        "label": "Go to App",
-        "href": "https://app.candidhr.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Contact Support",
-      "href": "mailto:support@candidhr.com"
-    }
-  },
-  "navigation": {
-    "tabs": [
-      {
-        "tab": "Help Center",
-        "groups": [
-          {
-            "group": "Getting Started",
-            "pages": [
-              "introduction",
-              "quick-start"
-            ]
-          },
-          {
-            "group": "Dashboard",
-            "pages": [
-              "dashboard/overview"
-            ]
-          },
-          {
-            "group": "Jobs",
-            "pages": [
-              "jobs/overview",
-              "jobs/create-a-job",
-              "jobs/launch-a-job"
-            ]
-          },
-          {
-            "group": "Workflows",
-            "pages": [
-              "jobs/workflows-overview",
-              "jobs/build-a-workflow",
-              "jobs/assign-a-workflow",
-              "jobs/workflow-visualizer",
-              "jobs/workflow-versions"
-            ]
-          },
-          {
-            "group": "Applicants",
-            "pages": [
-              "applicants/overview",
-              "applicants/reviewing-applicants",
-              "applicants/bulk-actions",
-              "applicants/sharing-profiles"
-            ]
-          },
-          {
-            "group": "Resume Screening",
-            "pages": [
-              "resume-screening/overview",
-              "resume-screening/scoring-and-preferences"
-            ]
-          },
-          {
-            "group": "Assessments",
-            "pages": [
-              "assessments/overview",
-              "assessments/create-assessment",
-              "assessments/view-results"
-            ]
-          },
-          {
-            "group": "Video Interviews",
-            "pages": [
-              "video-interviews/overview",
-              "video-interviews/setup-questions",
-              "video-interviews/review-responses"
-            ]
-          },
-          {
-            "group": "Settings",
-            "pages": [
-              "settings/overview",
-              "settings/manage-team",
-              "settings/roles-and-permissions"
-            ]
-          }
-        ]
+        "name": "CandidHR",
+        "url": "https://candidhr.ai"
       }
     ]
   },
-  "footer": {
-    "socials": {
-      "website": "https://candidhr.com"
+  "navigation": [
+    {
+      "group": "Account Settings",
+      "pages": [
+        "settings/overview",
+        "settings/profile",
+        "settings/account-info",
+        "settings/organization-info",
+        "settings/users",
+        "settings/templates",
+        "settings/roles",
+        "settings/support"
+      ]
+    },
+    {
+      "group": "Dashboard",
+      "pages": [
+        "dashboard/overview",
+        "dashboard/dashboard-module"
+      ]
+    },
+    {
+      "group": "Resume Screening",
+      "pages": [
+        "resume-screening/overview"
+      ]
+    },
+    {
+      "group": "Jobs",
+      "pages": [
+        "jobs/overview",
+        "jobs/job-creation-rapidly",
+        "jobs/create-a-job",
+        "jobs/invite-via-email"
+      ]
+    },
+    {
+      "group": "Assessments",
+      "pages": [
+        "assessments/overview",
+        "assessments/dashboard",
+        "assessments/create-test",
+        "assessments/create-assessment",
+        "assessments/browse-assessments",
+        "assessments/completion-report"
+      ]
+    },
+    {
+      "group": "Video Interviews",
+      "pages": [
+        "video-interviews/overview",
+        "video-interviews/dashboard",
+        "video-interviews/question-library",
+        "video-interviews/invite-candidates",
+        "video-interviews/candidate-experience"
+      ]
+    },
+    {
+      "group": "Workflows",
+      "pages": [
+        "workflows/overview",
+        "workflows/create-workflow",
+        "workflows/workflow-list",
+        "workflows/workflow-editor",
+        "workflows/conditions",
+        "workflows/assign-workflow",
+        "workflows/workflow-visualizer",
+        "workflows/workflow-versioning"
+      ]
     }
+  ],
+  "footer": {
+    "socials": {}
   }
 }

@@ -1,0 +1,116 @@
+---
+title: "Invite via Email"
+description: "Invite candidates directly to apply for a job by sending email invitations, via Excel bulk upload or manual entry."
+icon: "envelope"
+---
+
+The Invite via Email feature in CandidHR.ai allows recruiters to invite candidates directly to apply for a specific job by sending them an email invitation. It is useful when you already have a list of candidates and want to invite them to take part in your recruitment process.
+
+This guide explains how to open the feature, review invited candidates and invite new candidates.
+
+| Method | Description |
+|---|---|
+| Excel file | Bulk invite through an .xlsx file with up to 500 rows and a maximum size of 5 MB. |
+| Add emails manually | Type or paste email addresses, up to 50 candidates at a time. |
+
+## Opening Invite via Email
+
+1. Go to **Jobs**.
+2. Select a job that is published (Live).
+3. Click the **Invite via Email** tab (marked BETA).
+4. The Invite via Email tab opens on the **Invited Candidates** list.
+
+<Frame caption="The Invite via Email tab showing the Invited Candidates list">
+  <img src="/images/jobs/invite-via-email-1-invited-candidates.png" alt="Invite via Email tab with the Invited Candidates list showing email, sender, date sent, and status columns" />
+</Frame>
+
+## Invited Candidates
+
+**Viewing the list of invited candidates**
+
+On the Invite via Email tab, the Invited Candidates list shows every candidate who has already been invited. For each candidate, the list shows:
+
+- The candidate's email address.
+- The name of the person who sent the invite, and the date and time it was sent.
+- The status of the invite, for example, Sending or Sent.
+
+**Viewing invite details**
+
+- Find the candidate in the Invited Candidates list.
+- Click the details button at the right end of the candidate's row.
+- The **Invite details** window opens. It shows the delivery and engagement details for this candidate.
+- Click the close (X) button to return to the list.
+
+Under **ACTIVITY**, you can see who invited the candidate and when, followed by the delivery status of the email, for example, *Email delivered*. The Batch ID of the invite is shown at the bottom.
+
+<Frame caption="The Invite details window">
+  <img src="/images/jobs/invite-via-email-2-invite-details.png" alt="Invite details window showing Activity timeline with delivery status and Batch ID" />
+</Frame>
+
+**Resending, filtering, and searching**
+
+- **Resend an invite:** select the checkbox beside one or more candidates, then click **Resend**. The bar above the list shows how many candidates are selected. Click **Clear** to remove the selection.
+- **Filter by status:** use the **All-statuses** dropdown to show only candidates with a particular status.
+- **Search:** type an email address in the **Search email...** box.
+- **Refresh:** click the refresh button to update the list and status.
+
+<Frame caption="Selecting multiple candidates to resend the invite">
+  <img src="/images/jobs/invite-via-email-3-resend-filter.png" alt="Invited Candidates list with checkboxes selected on multiple rows and a Resend button appearing above" />
+</Frame>
+
+## Inviting Candidates
+
+You can invite candidates in two ways: by uploading an Excel file, or by adding emails manually. Both are available on the same screen.
+
+- On the **Invite via Email** tab, click **Invite Candidates** at the top right.
+- The invite screen opens. It shows **Drop your Excel file here to invite** and **Add emails manually**, separated by OR.
+
+### Option 1: Invite with an Excel file
+
+1. Click **Download Template**.
+2. Open the template and fill in the details. Use **Email**, **Name**, and **Contact** as the column headers.
+3. Save the file in .xlsx format.
+4. Drop the file into the **Drop your Excel file here to invite** area or click **browse your files** and select it. Each row becomes an invite.
+5. Click **Send Invites**.
+
+<Note>
+  Email is required in every row. Name and Contact can be blank. Invalid rows reject the whole file.
+</Note>
+
+<Note>
+  Other columns are ignored, and aliases are not supported. If your file comes from another source, such as a job portal, rename the column headers to match the template before uploading.
+</Note>
+
+### Option 2: Add emails manually
+
+1. In the **Add emails manually** box, type a candidate's email address and press Enter. You can also paste a comma-separated or space-separated list.
+2. Repeat until all candidates are added. The counter (for example, 0/50) shows how many emails you have added out of the maximum of 50.
+3. Click **Send Invites**.
+
+<Note>
+  Duplicate emails (not case-sensitive) and candidates already invited for this job are skipped automatically.
+</Note>
+
+<Frame caption="The invite screen with the Excel upload area and the Add emails manually box">
+  <img src="/images/jobs/invite-via-email-4-invite-screen.png" alt="Invite screen showing the Excel file drop zone on the left, an OR divider, and the Add emails manually input box on the right" />
+</Frame>
+
+## Confirmation
+
+- After you click **Send Invites**, an **Invites sent** window appears and shows how many candidates were invited, for example "1 candidate invited."
+- Click **Done** to close the window or click **View Invited Candidates** to go to the Invited Candidates list.
+
+<Frame caption="The Invites sent confirmation window">
+  <img src="/images/jobs/invite-via-email-5-confirmation.png" alt="Invites sent confirmation window showing the number of candidates invited, with Done and View Invited Candidates buttons" />
+</Frame>
+
+## Important Points to Remember
+
+| Topic | Details |
+|---|---|
+| Purpose | Recruiters can reach out to existing candidate lists without adding each candidate individually. |
+| File format | The column headers in your Excel file must match the template: Email, Name, and Contact. If you export candidates from a job portal, rename the headers before uploading. |
+| Bulk invitations | Upload an .xlsx file with up to 500 rows and a maximum file size of 5 MB. |
+| Manual invitations | You can add up to 50 candidates manually. |
+| Required details | Email is required in every row. Name and Contact can be blank. |
+| Duplicates | Duplicate emails and candidates already invited for this job are skipped automatically. |

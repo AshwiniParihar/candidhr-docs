@@ -1,0 +1,150 @@
+---
+title: "Workflow Visualizer"
+description: "Read-only view showing current applicant stages, workflow progression, configuration details, and candidate movement history."
+icon: "eye"
+---
+
+Read-only view showing current applicant stages, workflow progression, configuration details, and candidate movement history. The visualizer is available in read-only mode for tracking workflow execution.
+
+<Frame caption="Workflow Visualizer showing the full workflow with candidate counts at each stage">
+  <img src="/images/workflows/workflow-visualizer-1-visualizer-view.png" alt="Workflow Visualizer with a visual map of all stages, candidate counts, and movement history" />
+</Frame>
+
+## How Add Block Works
+
+1. Click the **+ (Add Block)** icon.
+
+<Frame caption="The Add Block icon on the workflow canvas">
+  <img src="/images/workflows/workflow-visualizer-2-add-block-modal.png" alt="Workflow canvas showing the + Add Block button between stages" />
+</Frame>
+
+2. The Add Block modal window opens.
+3. Select the required Module or Utility block.
+4. The selected block is automatically added to the workflow canvas for further configuration.
+
+## Resume Screening Configuration
+
+For any job application, the workflow typically begins with the Resume Screening stage. In this stage, candidates are evaluated based on predefined screening criteria, and depending on the configured conditions and scores, qualified candidates are automatically moved forward to the next stages of the hiring process. In this example, the conditions are combined using "All must be true (AND)", which means the candidate must satisfy every configured condition to proceed further.
+
+**Configured Conditions:**
+
+- **Overall Score ≥ 6** – The candidate must achieve an AI screening score of 6 or higher based on resume evaluation.
+- **Notice Period ≤ 15 Days** – The candidate's notice period should be 15 days or less.
+
+<Frame caption="Resume Screening configuration with AND conditions">
+  <img src="/images/workflows/workflow-visualizer-3-resume-screening-config.png" alt="Resume Screening stage configuration showing Overall Score greater than or equal to 6 and Notice Period less than or equal to 15 Days conditions with AND logic" />
+</Frame>
+
+**Additional Example Conditions That Can Be Added**
+
+You can further refine screening by adding more conditions such as:
+
+- Relevant Experience ≥ 3 Years
+- Expected CTC ≤ Budgeted Salary
+- Preferred Location = Mumbai
+- Current CTC within hiring range
+
+This helps recruiters automate shortlisting and ensure only suitable candidates move forward in the workflow.
+
+## Assessment Configuration
+
+<Frame caption="Assessment stage configuration panel">
+  <img src="/images/workflows/workflow-visualizer-4-assessment-config.png" alt="Assessment configuration panel showing questionnaire selection, questions selection, and Valid Till date fields" />
+</Frame>
+
+The Assessment stage enables recruiters to evaluate candidates using customizable or prebuilt assessments.
+
+Once candidates pass the configured Resume Screening criteria, they are automatically moved to the next stage of the workflow, such as an Assessment stage.
+
+In this example, the recruiter first selects an assessment or questionnaire that has already been created in the system and then configures it within the workflow.
+
+### Available Questionnaires
+
+Here, the recruiter selects a pre-created assessment or interview questionnaire from the system. Example:
+
+- Data Analyst Question Bank
+- Python Technical Assessment
+- Communication Skills Interview
+
+These questionnaires are usually created beforehand by the hiring or HR team.
+
+### Questions Selection
+
+After selecting the questionnaire, the recruiter can choose specific questions that should be included in the interview or assessment stage. Example:
+
+- SQL Query Questions
+- Python Scenario-Based Questions
+- Communication Evaluation Questions
+
+### Valid Till (Validity Period)
+
+This defines how long the assessment or interview link remains active for the candidate. Example:
+
+- **Valid Till: 3 Days** – This means the candidate must complete the assessment or video interview within 3 days of receiving the invitation link.
+
+Saved assessments can later be reused, modified, or removed as needed.
+
+### Assessment Condition Configuration for Filtering Candidates
+
+Once the questionnaire is configured, we proceed with condition-based filtering for the assessment stage. We primarily have two filtering criteria: **Status** and **Percentage Score**.
+
+- **Status:** This includes various outcome values such as Pass, Fail, Completed, or Pending.
+- **Percentage Score:** Recruiters can define the minimum percentage a candidate must score in the assessment.
+
+Based on these configured criteria, candidates are automatically filtered and moved to the next stage of the workflow accordingly.
+
+## Automated Video Interview Configuration
+
+<Frame caption="Automated Video Interview stage configuration panel">
+  <img src="/images/workflows/workflow-visualizer-5-avi-config.png" alt="AVI configuration panel showing question bank selection, question list, and validity period fields" />
+</Frame>
+
+Once candidates pass the configured Assessments criteria, they are automatically moved to the Automated Video Interview stage of the workflow. In this stage, the recruiter selects a pre-created video interview questionnaire from the available question banks and configures it within the workflow. The selected questionnaire may include technical, behavioral, or communication-based interview questions that candidates must answer through recorded video responses.
+
+The recruiter can also define the validity period for the interview link. For example, if the validity is set to 3 days, candidates must complete the video interview within 3 days of receiving the invitation.
+
+<Steps>
+  <Step title="Select the questionnaire">
+    Select pre-created video interview questionnaire from the available question banks.
+  </Step>
+  <Step title="Adjust questions">
+    Add or remove interview questions.
+  </Step>
+  <Step title="Set the validity period">
+    Set the validity period.
+  </Step>
+  <Step title="Review selected questions">
+    Review selected questions.
+  </Step>
+  <Step title="Save the configuration">
+    Save the configuration.
+  </Step>
+</Steps>
+
+All candidate responses are securely stored for recruiter review.
+
+### Automated Video Interview Condition Configuration for Filtering Candidates
+
+Once the Automated Video Interview questionnaire is configured, we proceed with condition-based filtering for the interview stage. We primarily use the **Status** condition to determine candidate progression within the workflow.
+
+The Status field includes various values such as:
+
+- Started
+- Completed
+- Link Opened
+- Disqualified
+
+For example:
+
+- If the condition is set to **Status = Completed**, only candidates who successfully complete the Automated Video Interview will move to the next stage of the workflow.
+- Candidates with statuses such as Started or Link Opened will not proceed further until the interview is completed.
+
+Based on the configured status criteria, candidates are automatically filtered and routed to the appropriate next stage in the hiring workflow.
+
+<Frame caption="AVI condition configuration showing Status = Completed filter">
+  <img src="/images/workflows/workflow-visualizer-6-avi-condition.png" alt="AVI condition block configuration showing Status equals Completed as the filtering criterion" />
+</Frame>
+
+<Note>
+  Nested groups can also be used for advanced condition logic.
+</Note>

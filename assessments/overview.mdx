@@ -1,83 +1,33 @@
 ---
-title: "Assessments Overview"
-description: "Create and assign aptitude, coding, or custom tests to your hiring pipeline."
+title: "Assessment Module"
+description: "Create, manage, assign, and monitor assessments and tests for your recruitment pipeline."
+icon: "cubes"
 ---
-
-## Overview
-
-The Assessment Module helps you create, manage, assign, and monitor assessments efficiently. It provides quick access to test creation, assessment configuration, and result tracking.
 
 <Note>
-  Only users with **Admin** and **Editor** roles have permission to create assessments.
+  Only users with Admin and Editor roles have permission to create assessments in the Assessment Module.
 </Note>
 
-<Frame>
-  <img src="/images/assessments/image32.png" alt="Assessments dashboard showing metrics and quick actions" />
+The Assessment Module is designed to help users create, manage, assign, and monitor assessments efficiently. The interface provides quick access to assessment creation, test creation and advanced assessment configurations.
+
+<Frame caption="Assessment Module overview showing the dashboard and quick action cards">
+  <img src="/images/assessments/overview-1-module-overview.png" alt="Assessment Module homepage with metric cards for Total Assessments, Active Assessments, Drafts, and Library Tests, plus Quick Actions" />
 </Frame>
 
----
-
-## Dashboard Metrics
-
-| Metric | Description |
-|---|---|
-| **Total Assessments** | Total number of assessments created |
-| **Active Assessments** | Number of currently active assessments |
-| **Drafts** | Assessments saved as drafts, not yet published |
-| **Library Tests** | Tests available in the test library |
-
-<Tip>
-  Before creating an assessment, ensure at least one test exists in the Test Library. Create the test first — without published tests, assessment sections cannot be configured.
-</Tip>
-
----
-
-## Quick Actions
-
-| Action | Description |
-|---|---|
-| **Create Assessment** | Build a reusable assessment template with sections and rules |
-| **Browse Assessments** | View, edit, and manage existing assessment templates |
-| **Create Test** | Create an aptitude or coding test for the library |
-| **Browse Tests** | Track, manage, and reuse existing tests |
-
----
-
-## Browsing Assessments
-
-Search and filter all assessments created within the platform using the search bar in the top-right corner.
-
-<Frame>
-  <img src="/images/assessments/image59.png" alt="Browse assessments with filtering options" />
-</Frame>
-
-| Filter / Sort | Description |
-|---|---|
-| All / Draft / Published / Archived | Filter by status |
-| Newest / Oldest First | Sort by creation date |
-| Title A–Z / Z–A | Alphabetical sorting |
-| Most / Least Questions | Sort by question count |
-
----
-
-## Browsing Tests
-
-Search for tests using the keyword or title search bar.
-
-<Frame>
-  <img src="/images/assessments/image60.png" alt="Browse tests with filtering options" />
-</Frame>
-
-| Filter / Sort | Description |
-|---|---|
-| All / Draft / Published / Archived | Filter by status |
-| Newest / Oldest First | Sort by creation date |
-| Recently Updated | Most recently modified tests |
-| Most Questions / Most Marks | Tests with more questions / highest marks |
-
----
-
-## Related Articles
-
-- [Create an Assessment](/assessments/create-assessment)
-- [View Assessment Results](/assessments/view-results)
+<CardGroup cols={2}>
+  <Card title="Dashboard & Quick Actions" icon="gauge" href="/assessments/dashboard">
+    Overview of assessment metrics and shortcuts to common actions.
+  </Card>
+  <Card title="Create a Test" icon="file-pen" href="/assessments/create-test">
+    Build aptitude or coding tests to add to your test library.
+  </Card>
+  <Card title="Create an Assessment" icon="clipboard-list" href="/assessments/create-assessment">
+    Group multiple tests into a single assessment session.
+  </Card>
+  <Card title="Browse Assessments & Tests" icon="magnifying-glass" href="/assessments/browse-assessments">
+    Search, filter, and manage existing assessments and tests.
+  </Card>
+  <Card title="Completion Report" icon="chart-bar" href="/assessments/completion-report">
+    Review candidate performance, timelines, and proctoring insights.
+  </Card>
+</CardGroup>

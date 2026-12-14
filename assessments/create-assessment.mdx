@@ -1,243 +1,156 @@
 ---
-title: "Create an Assessment"
-description: "Build aptitude or coding tests and group them into assessments for your hiring pipeline."
+title: "Creating an Assessment"
+description: "Group multiple tests into a single assessment session with sections, instructions, proctoring, and candidate assignment."
+icon: "clipboard-list"
 ---
 
-## Overview
+<Note>
+  **Create Test** is used to create a set of questions, whereas **Create Assessment** is used to create an assessment session where multiple tests can be grouped together. For example, for an Associate Data Analyst role, users can create separate tests such as an Aptitude Test and a Coding Test, and assign both tests within a single assessment.
+</Note>
 
-The Assessment Module has two distinct creation flows:
+To create an assessment, click on **Create Assessment** option from Quick Actions.
 
-- **Create Test** - Build a set of questions (aptitude or coding) and save it to the Test Library
-- **Create Assessment** - Group multiple tests into a single assessment session with proctoring, instructions, and scoring rules
-
-Start by creating your tests first, then combine them into an assessment.
-
----
-
-## Step 1: Create a Test
-
-Navigate to **Assessments > Create Test** from the Quick Actions panel.
-
-### Basic Information
-
-<Frame>
-  <img src="/images/assessments/image33.png" alt="Create test basic information form" />
+<Frame caption="Create Assessment entry point in Quick Actions">
+  <img src="/images/assessments/create-assessment-1-create-button.png" alt="Quick Actions panel with the Create Assessment card highlighted" />
 </Frame>
 
-| Field | Required | Description |
-|---|---|---|
-| Test Name | Yes | Clear, descriptive name (e.g. SQL Fundamentals) |
-| Description | No | Short summary of what the test evaluates |
-| Instructions | No | Guidance candidates see before starting |
-
----
-
-## Aptitude Test
-
-### Adding Questions
-
-<Frame>
-  <img src="/images/assessments/image34.png" alt="Aptitude test question creation methods" />
+<Frame caption="New Assessment form">
+  <img src="/images/assessments/create-assessment-2-new-assessment.png" alt="Create Assessment form with Basic Info fields including Assessment Title, Description, Default Duration, Passing Score, and Skills" />
 </Frame>
 
-| Method | Description |
-|---|---|
-| **Manually Add Questions** | Add question, choose type (Single/Multiple Choice, Text), set difficulty, points, and time limit |
-| **Upload Excel** | Bulk upload via Excel template (download using the Download Template button) |
-| **Generate with AI** | Specify topic, number, difficulty, and question types, review the preview and click Add to Test |
-
-<Frame>
-  <img src="/images/assessments/image39.png" alt="AI question generation for aptitude tests" />
-</Frame>
-
-<Tip>
-  After generating questions with AI, save all generated questions. If you need more, click Generate again to create the next set.
-</Tip>
-
-**Best Practices**
-- Ensure all questions are clear, grammatically correct, and free from ambiguity
-- Maintain a balanced mix of easy, medium, and difficult questions
-- Validate correct answers and scoring configurations before publishing
-
-### Publishing the Test
-
-Once all questions are added, click **Publish**. Then click **Close** - the test will appear in the Test Library.
-
----
-
-## Coding Test
-
-<Frame>
-  <img src="/images/assessments/image41.png" alt="Coding test question creation" />
-</Frame>
-
-### Manually Add a Problem
-
-Click **+ Add** or **+ New Problem** to create a programming question.
-
-| Field | Description |
-|---|---|
-| Problem Title and Difficulty | Easy, Medium, or Hard |
-| Problem Statement | Rich-text description (AI generation available) |
-| Supported Languages | Programming languages available to candidates |
-| Test Cases | Automated evaluation cases (not visible to candidates) |
-| Starter Code / Reference Solution | Help candidates begin and provide internal validation |
-
-### Generate with AI
-
-<Frame>
-  <img src="/images/assessments/image40.png" alt="AI generation for coding problems" />
-</Frame>
-
-| Field | Description |
-|---|---|
-| Problem Title and Difficulty | Easy, Medium, or Hard |
-| AI Prompt | Describe coding requirements for generating accurate coding challenges |
-| Supported Languages | Programming languages available to candidates |
-| Test Cases | Automated evaluation cases |
-
-Once complete: click **Save**, then **Publish**, then **Close**. The test appears in the Test Library.
-
-**Best Practices**
-- Use clear and detailed problem statements so candidates understand the requirements
-- Provide sample inputs and outputs to illustrate expected behaviour
-- Include difficulty levels from basic to advanced
-- Configure supported languages according to the job requirements
-
----
-
-## Step 2: Create an Assessment
-
-Navigate to **Assessments > Create Assessment** from the Quick Actions panel.
-
-### Basic Info
-
-<Frame>
-  <img src="/images/assessments/image47.png" alt="Assessment basic info form" />
-</Frame>
+## Step 1: Basic Info
 
 | Field | Description |
 |---|---|
 | Assessment Title | Unique, descriptive title |
-| Description | Brief explanation of what the assessment covers |
+| Description | Brief explanation of coverage |
 | Default Duration | Total duration in minutes |
-| Passing Score (%) | Minimum percentage required to pass |
-| Skills (Tags) | Relevant skill tags for organisation and searchability |
+| Passing Score (%) | Minimum percentage to pass |
+| Skills (Tags) | Relevant skill tags |
 
----
+**Best Practices**
 
-### Sections - Adding Tests
+- Use clear and meaningful assessment titles so candidates can easily understand the purpose of the assessment.
+- Configure realistic time limits and passing scores based on question difficulty and candidate experience level.
+- Add proper descriptions and relevant skill tags to improve assessment organization and searchability.
 
-<Frame>
-  <img src="/images/assessments/image48.png" alt="Assessment sections with multiple tests" />
+## Step 2: Sections
+
+<Frame caption="Test Sections area showing an added section with configuration options">
+  <img src="/images/assessments/create-assessment-3-sections.png" alt="Test Sections area with a section card showing the selected test, Questions to Show, Required Questions, and Shuffle Questions settings" />
 </Frame>
 
-Click **+ Add Section**, select a published test from the dropdown, then configure:
+<Frame caption="Multiple sections added to the assessment">
+  <img src="/images/assessments/create-assessment-4-sections-2.png" alt="Assessment with two sections: an Aptitude Test section and a Coding Test section, each with their own configuration" />
+</Frame>
 
-| Setting | Description |
-|---|---|
-| **Questions to Show** | How many questions candidates will see (e.g. show 5 out of 10) |
-| **Required Questions** | Minimum number of questions candidates must answer |
-| **Shuffle Questions** | Randomises question order for each candidate |
+Click **+ Add Section**, select a published test, then configure **Questions to Show**, **Required Questions**, and enable **Shuffle Questions** to randomize order.
 
-#### Adding Multiple Tests
+### Adding Multiple Tests Using Sections
 
-You can add multiple tests to a single assessment by creating separate sections. This lets you evaluate candidates across different skill sets in one session.
+You can add multiple tests to a single assessment by creating separate sections.
 
 <Steps>
   <Step title="Navigate to Test Sections">
-    Open the sections area in the assessment builder.
+    Navigate to the **Test Sections** area.
   </Step>
   <Step title="Add a section">
-    Click **+ Add Section** and select a published test from the dropdown.
+    Click **+ Add Section**.
   </Step>
-  <Step title="Configure questions">
-    Set Questions to Show, Required Questions, and enable Shuffle if needed.
+  <Step title="Select a test">
+    Select a test from the dropdown.
   </Step>
-  <Step title="Repeat">
-    Click **+ Add Section** again to add more tests to the same assessment.
+  <Step title="Configure question settings">
+    Configure question settings.
+  </Step>
+  <Step title="Repeat for additional tests">
+    Repeat the process to add additional sections and tests.
   </Step>
 </Steps>
-
-<Tip>
-  Use question shuffling to improve assessment integrity and reduce answer sharing between candidates.
-</Tip>
-
----
-
-### Instructions
-
-<Frame>
-  <img src="/images/assessments/image50.png" alt="Candidate instructions step" />
-</Frame>
-
-Provide guidance candidates will see before starting the assessment. Example instructions:
-
-- Please read all questions carefully before answering
-- Ensure you have a stable internet connection
-- Do not refresh or close the browser window during the assessment
-- Once submitted, answers cannot be modified
-- Ensure all mandatory questions are answered before submission
-
----
-
-### Proctoring
-
-<Frame>
-  <img src="/images/assessments/image51.png" alt="Proctoring settings" />
-</Frame>
-
-Enable proctoring controls to ensure a fair and secure assessment experience.
 
 | Feature | Description |
 |---|---|
-| **Fullscreen Mode** | Candidates must remain in fullscreen |
-| **Tab Switching Detection** | Tracks when candidates leave the tab |
-| **Disable Copy/Paste** | Prevents copying/pasting within the assessment |
-| **Single Screen Only** | Prevents use of multiple monitors |
-| **Webcam Monitoring** | Captures live video during the session |
-| **Eye-Gaze Monitoring** | Tracks where candidates are looking |
-| **Auto-submit on Violation** | Automatically submits when a violation is detected |
-
-<Note>
-  Enable only the proctoring features required based on assessment sensitivity. Behavioural analytics such as eye tracking are used as supporting information only.
-</Note>
-
----
-
-### Publish and Assign Candidates
-
-<Steps>
-  <Step title="Create the assessment">
-    Once all configuration is complete, click **Create Assessment**.
-  </Step>
-  <Step title="Publish">
-    Click **Publish Assessment** to make it available for assignment.
-  </Step>
-  <Step title="Assign candidates">
-    Click **Assign Candidates** and choose how to invite:
-
-    | Option | Description |
-    |---|---|
-    | Invite by Email | Enter candidate emails to send direct invitations |
-    | Select Existing Applicants | Choose candidates already in the system |
-    | Validity Window | Period during which candidates can access the assessment |
-    | Reminder Emails | Automatically notify candidates before the deadline |
-  </Step>
-</Steps>
-
-<Frame>
-  <img src="/images/assessments/image55.png" alt="Assign candidates to assessment" />
-</Frame>
+| Test Sections | The Test Sections area allows users to assign and configure multiple tests within a single assessment. This feature helps users evaluate candidates across different skill sets in one assessment session. |
+| Add Section | Users can click the **Add Section** button available at the top-right corner to include additional tests within the assessment. |
+| Published Tests Only | Only published tests are available in the test dropdown list. |
+| Questions to Show | This setting defines the number of questions candidates will see during the assessment. Example: Show 5 questions or Show all 10 questions from a 10-question test. |
+| Required Questions | This setting defines the minimum number of questions candidates must answer from the displayed questions. Example: Show 10 questions, Require 8 — candidates see 10 and must answer at least 8. |
+| Shuffle Questions | The Shuffle Questions in this Section option randomizes the order of questions for each candidate. |
 
 **Best Practices**
-- Review all configurations carefully before publishing
-- Confirm that all sections, questions, and scoring rules are properly set up
-- Use clear and meaningful assessment titles so candidates understand the purpose
 
----
+- Use question shuffling to improve assessment integrity and reduce answer sharing.
+- Configure appropriate question counts to avoid overly lengthy assessment sections.
 
-## Related Articles
+## Step 3: Instructions
 
-- [Assessments Overview](/assessments/overview)
-- [View Assessment Results](/assessments/view-results)
+This section allows users to provide guidance to candidates before starting the assessment.
+
+<Frame caption="Instructions editor for the assessment">
+  <img src="/images/assessments/create-assessment-5-instructions.png" alt="Instructions step showing a rich-text editor with example candidate instructions" />
+</Frame>
+
+**Example Candidate Instructions**
+
+- Please read all questions carefully before answering.
+- Ensure you have a stable internet connection.
+- Do not refresh or close the browser window during the assessment.
+- Once submitted, answers cannot be modified.
+- Ensure all mandatory questions are answered before submission.
+
+**Best Practices**
+
+- Provide clear instructions regarding assessment rules, duration, and submission guidelines.
+
+## Step 4: Proctoring
+
+To help ensure a fair and secure assessment experience for all candidates, this assessment uses selected proctoring and monitoring controls.
+
+<Frame caption="Proctoring options toggle panel">
+  <img src="/images/assessments/create-assessment-6-proctoring.png" alt="Proctoring step showing toggle switches for Fullscreen Mode, Tab Switching Detection, Disable Copy/Paste, Single Screen Only, and more" />
+</Frame>
+
+<Frame caption="Additional proctoring settings including webcam and eye-gaze monitoring">
+  <img src="/images/assessments/create-assessment-7-proctoring-2.png" alt="Proctoring settings continued showing Webcam Monitoring, Eye-Gaze Monitoring, and Auto-submit on Violation toggles" />
+</Frame>
+
+| Feature | Description |
+|---|---|
+| Fullscreen Mode | Candidates must remain in Fullscreen |
+| Tab Switching Detection | Tracks when candidates leave the tab |
+| Disable Copy/Paste | Prevents copying/pasting within assessment |
+| Single Screen Only | Prevents use of multiple monitors |
+| Webcam Monitoring | Captures live video during the session |
+| Eye-Gaze Monitoring | Tracks where candidates are looking |
+| Auto-submit on Violation | Automatically submits when a violation is detected |
+
+**Best Practices**
+
+- Enable only required proctoring features based on assessment sensitivity.
+- Behavioural analytics features, such as eye tracking, are used only as additional supporting information during the assessment process. The system may observe behavioural patterns like eye movement, screen focus, and unusual activity.
+
+## Publish Assessment
+
+<Frame caption="Publish Assessment button at the end of the setup flow">
+  <img src="/images/assessments/create-assessment-8-publish.png" alt="Assessment setup final screen showing the Create Assessment and Publish Assessment buttons" />
+</Frame>
+
+Once all the setup is configured, click on **Create Assessment**. Then click on **Publish assessment**. Once assessment is published click on **Assign candidates**.
+
+**Best Practices**
+
+- Review all configurations carefully before publishing the assessment.
+- Confirm that all sections, questions, and scoring rules are properly configured.
+
+## Assigning Candidates
+
+<Frame caption="Assign Candidates panel">
+  <img src="/images/assessments/create-assessment-9-assign-candidates.png" alt="Assign Candidates modal showing Invite by Email, Select Existing Applicants, Validity Window, and Reminder Emails options" />
+</Frame>
+
+| Option | Description |
+|---|---|
+| Invite by Email | Enter candidate emails to send direct invitations |
+| Select Existing Applicants | Choose candidates already in the system |
+| Validity Window | Period candidates can access the assessment |
+| Reminder Emails | Automatically notify candidates before the deadline |

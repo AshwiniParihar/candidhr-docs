@@ -1,0 +1,33 @@
+---
+title: "Configuring Conditions"
+description: "Add AND/OR conditional logic to workflow stages to automate candidate filtering and progression."
+icon: "code-branch"
+---
+
+Conditions automate filtering using **AND** (all must be true) or **OR** (at least one) logic. After configuring, add stages under True or False branches.
+
+| Condition Type | Available Criteria |
+|---|---|
+| Resume Screening | Experience, Current CTC, Notice Period, other candidate fields |
+| Assessment | Status text and percentage score |
+| Automated Video Interview | Started, Completed, Link opened, disqualified |
+
+<Frame caption="Condition configuration panel showing AND/OR logic and criteria fields">
+  <img src="/images/workflows/conditions-1-configure-conditions.png" alt="Condition block configuration showing AND logic selector and criteria rows for Resume Screening fields" />
+</Frame>
+
+<Frame caption="Condition block with True and False branches visible in the workflow canvas">
+  <img src="/images/workflows/conditions-2-condition-types.png" alt="Workflow canvas showing a condition block with True branch leading to the next stage and False branch ending" />
+</Frame>
+
+<Warning>
+  Action stages cannot be added before condition stages. Resume Screening can only be added once. At least one stage must exist before adding a condition.
+</Warning>
+
+## Stage Deletion
+
+| Deletion Type | Behavior |
+|---|---|
+| Normal Deletion | Stages without conditions can be deleted directly |
+| Delete All | Removes the condition and all connected stages from both branches |
+| Keep True Branch | Removes only the condition and false branch; true branch stages remain |
