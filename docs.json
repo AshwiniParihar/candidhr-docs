@@ -20,77 +20,84 @@
       }
     ]
   },
-  "navigation": [
-    {
-      "group": "Account Settings",
-      "pages": [
-        "settings/overview",
-        "settings/profile",
-        "settings/account-info",
-        "settings/organization-info",
-        "settings/users",
-        "settings/templates",
-        "settings/roles",
-        "settings/support"
-      ]
-    },
-    {
-      "group": "Dashboard",
-      "pages": [
-        "dashboard/overview",
-        "dashboard/dashboard-module"
-      ]
-    },
-    {
-      "group": "Resume Screening",
-      "pages": [
-        "resume-screening/overview"
-      ]
-    },
-    {
-      "group": "Jobs",
-      "pages": [
-        "jobs/overview",
-        "jobs/job-creation-rapidly",
-        "jobs/create-a-job",
-        "jobs/invite-via-email"
-      ]
-    },
-    {
-      "group": "Assessments",
-      "pages": [
-        "assessments/overview",
-        "assessments/dashboard",
-        "assessments/create-test",
-        "assessments/create-assessment",
-        "assessments/browse-assessments",
-        "assessments/completion-report"
-      ]
-    },
-    {
-      "group": "Video Interviews",
-      "pages": [
-        "video-interviews/overview",
-        "video-interviews/dashboard",
-        "video-interviews/question-library",
-        "video-interviews/invite-candidates",
-        "video-interviews/candidate-experience"
-      ]
-    },
-    {
-      "group": "Workflows",
-      "pages": [
-        "workflows/overview",
-        "workflows/create-workflow",
-        "workflows/workflow-list",
-        "workflows/workflow-editor",
-        "workflows/conditions",
-        "workflows/assign-workflow",
-        "workflows/workflow-visualizer",
-        "workflows/workflow-versioning"
-      ]
-    }
-  ],
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Help Center",
+        "groups": [
+          {
+            "group": "Account Settings",
+            "pages": [
+              "settings/overview",
+              "settings/profile",
+              "settings/account-info",
+              "settings/organization-info",
+              "settings/users",
+              "settings/templates",
+              "settings/roles",
+              "settings/support"
+            ]
+          },
+          {
+            "group": "Dashboard",
+            "pages": [
+              "dashboard/overview",
+              "dashboard/dashboard-module"
+            ]
+          },
+          {
+            "group": "Resume Screening",
+            "pages": [
+              "resume-screening/overview"
+            ]
+          },
+          {
+            "group": "Jobs",
+            "pages": [
+              "jobs/overview",
+              "jobs/job-creation-rapidly",
+              "jobs/create-a-job",
+              "jobs/invite-via-email"
+            ]
+          },
+          {
+            "group": "Assessments",
+            "pages": [
+              "assessments/overview",
+              "assessments/dashboard",
+              "assessments/create-test",
+              "assessments/create-assessment",
+              "assessments/browse-assessments",
+              "assessments/completion-report"
+            ]
+          },
+          {
+            "group": "Video Interviews",
+            "pages": [
+              "video-interviews/overview",
+              "video-interviews/dashboard",
+              "video-interviews/question-library",
+              "video-interviews/invite-candidates",
+              "video-interviews/candidate-experience"
+            ]
+          },
+          {
+            "group": "Workflows",
+            "pages": [
+              "workflows/overview",
+              "workflows/create-workflow",
+              "workflows/workflow-list",
+              "workflows/workflow-editor",
+              "workflows/conditions",
+              "workflows/assign-workflow",
+              "workflows/workflow-visualizer",
+              "workflows/workflow-versioning"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "footer": {
     "socials": {}
   }
